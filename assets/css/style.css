@@ -1,0 +1,80 @@
+:root{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(39, 39, 39);
+}
+
+.calcContainer{
+    margin: 25vw;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    width: 50vw;
+    height: 50vh;
+    background-color:rgb(118, 147, 185);
+    border-radius: 35px;
+    padding: 20px;
+    border: 5px solid rgb(25, 70, 129);
+}
+
+.calcContainer h1{
+    text-align: center;
+    font-size: 1.8em;
+    font-weight: bold;
+    color:rgb(25, 70, 129);
+    padding-bottom: 15px;
+}
+
+.result{
+    background-color: white;
+    border-radius: 15px;
+    height: 60px;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 2em;
+    font-family: 'Orbitron', sans-serif;
+    color:rgb(39, 39, 39);
+    width: 70%;
+    margin-left: 5px;
+}
+
+button{
+    width: 70px;
+    height: 70px;
+    margin: 5px;
+    color:rgb(39, 39, 39);
+    font-weight: bold;
+    border-radius: 50%;
+    font-size: 1.5em;
+    font-family: 'Digital-7', 'Courier-New', 'Courier New', Courier, monospace;
+    filter: drop-shadow(3px 3px 1px rgba(0,0,0,0.3));
+    border-style: none;
+}
+
+.buttonNum{
+    background-color:rgb(188, 206, 229);
+    border-color: rgb(84, 141, 216);
+}
+.buttonSym{
+    background-color:rgb(205, 178, 214);
+    border-color: rgb(139, 68, 163);
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+}

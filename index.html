@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Ej</title>
+    <link rel=stylesheet href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="headerContainer">
+        </div>
+    </header>
+    
+    <main>
+        <!-- Contenedor main-->
+        <div class="calcContainer">
+                <h1>CALCULATOR 3.000</h1>
+                <!-- FILA 1 -->
+                <div class="row">
+                    <input class="result" id="result" type="text" disabled value='0'>
+                    <button class="buttonSym" id="bttnDel" data-value='del'><</button>
+                </div>
+            
+                <!-- FILA 2 -->
+                <div class="row">
+                    <button class="buttonNum" id="num7" data-value='7'>7</button>        
+                    <button class="buttonNum" id="num8" data-value='8'>8</button>
+                    <button class="buttonNum" id="num9" data-value='9'>9</button>                  
+                    <button class="buttonSym" id="bttn+" data-value='+'>+</button>
+                </div>
+
+                <!-- FILA 3 -->
+                <div class="row">
+                    <button class="buttonNum" id="num4" data-value='4'>4</button>
+                    <button class="buttonNum" id="num5" data-value='5'>5</button>
+                    <button class="buttonNum" id="num6" data-value='6'>6</button>
+                    <button class="buttonSym" id="bttn-" data-value='-'>-</button>
+                </div>
+                
+                <!-- FILA 4 -->
+                <div class="row">
+                    <button class="buttonNum" id="num1" data-value='1'>1</button>
+                    <button class="buttonNum" id="num2" data-value='2'>2</button>
+                    <button class="buttonNum" id="num3" data-value='3'>3</button>
+                    <button class="buttonSym" id="bttn*" data-value='*'>*</button>
+                </div>
+
+                <!-- FILA 5 -->
+                <div class="row">
+                    <button class="buttonSym" id="bttnC" data-value='C'>C</button>
+                    <button class="buttonNum" id="num0" data-value='0'>0</button>
+                    <button class="buttonSym" id="bttn=" data-value='='>=</button>
+                    <button class="buttonSym" id="bttn/" data-value='/'>/</button>
+                </div>                
+        </div>
+
+    </main>
+    
+    <script src="./assets/js/scripts.js"></script>
+</body>
+
+</html>
